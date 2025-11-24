@@ -1,0 +1,232 @@
+/* ========== BASE ========== */
+body {
+  font-family: 'Open Sans', sans-serif;
+  background-color: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+/* ========== TOPO ========== */
+.logo {
+  font-size: 32px;
+  font-weight: bold;
+  color: #3d6f30;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  padding: 0 5px;
+}
+
+.menu a:hover {
+  color: #000;
+}
+
+/* ========== SECTION MAIOR ========== */
+section.container {
+  margin-top: 50px !important;
+  padding-top: 60px;
+  padding-bottom: 60px;
+  min-height: 75vh;
+  display: flex;
+  align-items: center;
+}
+
+.row {
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+/* ========== TEXTO MAIOR ========== */
+.texto-col {
+  position: relative;
+  padding-left: 3rem;
+}
+
+.texto-col h3,
+.texto-col h2 {
+  font-size: 2.2rem;
+  font-weight: bold;
+}
+
+#texto-carrossel {
+  font-size: 1.25rem;
+  line-height: 1.7;
+  margin-top: 15px;
+}
+
+/* ========== SETA ESQUERDA ========== */
+.seta-esq {
+  position: absolute;
+  left: -60px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  font-size: 35px;
+  cursor: pointer;
+  color: #444;
+  line-height: 1;
+  padding: 0;
+}
+
+.seta-esq:hover {
+  color: #000;
+}
+
+/* ========== CARROSSEL ========== */
+.carrossel-box {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.carrossel-conteudo {
+  text-align: center;
+  width: 100%;
+}
+
+.carrossel-conteudo img {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+/* ================= CARDS SLIDE 2 ================= */
+#cards-container {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  flex-wrap: nowrap;
+  margin-top: -30px;
+}
+
+
+
+
+#cards-container .card {
+  flex: 1 1 50%;      /* cards vão crescer igualmente */
+  max-width: none;  /* remove limite de largura */
+  border: 2px solid #D8C170;
+  background: #fff;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+  min-width: 250px; /* mantém um mínimo de largura */
+}
+
+#cards-container h5 {
+  font-size: 1.25rem;
+  color: #5A932A;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+#cards-container p {
+  font-size: 1rem;
+  line-height: 1.5;
+  text-align: left;
+  margin: 0;
+}
+
+#cards-container img {
+  width: 100%;
+  height: auto;
+  margin-top: 10px;
+  object-fit: contain;
+}
+
+/* RESPONSIVO */
+@media (max-width: 991.98px) {
+  #cards-container {
+    flex-wrap: wrap;
+  }
+
+  #cards-container .card {
+    flex: 1 1 48%;
+    max-width: 48%;
+  }
+}
+
+@media (max-width: 575.98px) {
+  #cards-container .card {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+}
+
+
+/* ========== SETA DIREITA ========== */
+.seta-dir {
+  position: absolute;
+  right: -40px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  font-size: 35px;
+  cursor: pointer;
+  color: #444;
+  line-height: 1;
+  padding: 0;
+}
+
+.seta-dir:hover {
+  color: #000;
+}
+
+/* ========== RESPONSIVIDADE ========== */
+@media (max-width: 991.98px) {
+
+  section.container {
+    min-height: auto;
+    padding-bottom: 40px;
+  }
+
+  .texto-col {
+    padding-left: 1.5rem;
+  }
+
+  .seta-esq {
+    left: 0;
+    font-size: 48px;
+  }
+
+  .seta-dir {
+    right: 0;
+    font-size: 48px;
+  }
+
+  .carrossel-conteudo img,
+  #cards-container img {
+    max-width: 600px;
+  }
+}
+
+@media (max-width: 575.98px) {
+
+  .seta-esq,
+  .seta-dir {
+    font-size: 38px;
+  }
+
+  #texto-carrossel {
+    font-size: 1.1rem;
+  }
+
+  .texto-col {
+    padding-left: 1rem;
+  }
+
+  .carrossel-conteudo img,
+  #cards-container img {
+    max-width: 420px;
+  }
+}
